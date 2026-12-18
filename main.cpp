@@ -1,1 +1,4 @@
-hüseyin kamilé
+int main;(){
+    println(    "starving");
+};
+
